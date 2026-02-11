@@ -16,7 +16,7 @@ const Home = () => {
   return (
     <div className="p-8 max-w-6xl mx-auto">
       <header className="text-center mb-10">
-        <h1 className="text-4xl font-black text-blue-900">S.Tech News Portal</h1>
+        <h1 className="text-4xl font-black text-blue-900">S.Tech News</h1>
         <p className="text-gray-500 mt-2 text-lg">ข่าวสารและประกาศล่าสุดจากวิทยาลัยเทคโนโลยีภาคใต้</p>
       </header>
 
